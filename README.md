@@ -1,34 +1,63 @@
-<p align="center"><img src="./pulse-icon.png" alt="Pulse app icon" width="80" height="80"></p>
-<h1 align="center">Pulse · macOS menu bar system monitor</h1>
-<p align="center"><strong>Pulse by Shahariar Jaman</strong> shows CPU load, memory usage, available disk space, and network speeds in your Mac’s menu bar.</p>
-<p align="center"><strong>macOS 14 or later</strong> · Apple silicon and Intel · Free</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.png">
+  <img src="banner-light.png" alt="Pulse — See what your Mac is doing. CPU load, memory usage, disk space, and live network speeds stay within reach in the menu bar." width="1600">
+</picture>
 
-[Releases](https://github.com/shrotshahariar/Pulse/releases) · [FAQ](FAQ.md) · [Contact the developer](CONTACT.md)
+<p align="center">
+  <a href="https://github.com/shrotshahariar/Pulse/releases/download/1/Pulse.zip"><img src="download-macos.png" alt="Download Pulse for macOS" width="320" height="60"></a>
+</p>
+<p align="center"><strong>macOS 14+ · Apple silicon and Intel</strong><br>Free to use · Monitoring history stays on your Mac</p>
+<p align="center"><a href="https://github.com/shrotshahariar/Pulse/releases/latest">Release notes</a> · <a href="https://github.com/shrotshahariar/Pulse/issues">Report an issue</a> · <a href="#install-on-a-mac">Installation</a></p>
 
-## Download Pulse
+---
 
-[Download Pulse for macOS](https://github.com/shrotshahariar/Pulse/releases/download/1/Pulse.zip). Unzip the app and move it to Applications. This build is ad-hoc signed and has not been notarized by Apple, so macOS may block it on first launch. The [release notes](https://github.com/shrotshahariar/Pulse/releases/tag/1) are available on GitHub.
+## Pulse
 
-## Monitor CPU, memory, disk, and network activity
+See what your Mac is doing. CPU load, memory usage, disk space, and live network speeds stay within reach in the menu bar.
 
-When your Mac slows down, click the CPU or memory reading to inspect what changed. When a transfer feels slow, open Network Activity and hover over the graph to see the speed at that moment.
+## Download
 
-| To see… | Open… |
+**[Download Pulse for macOS](https://github.com/shrotshahariar/Pulse/releases/download/1/Pulse.zip)** · [All releases](https://github.com/shrotshahariar/Pulse/releases)
+
+| Release | Requires | Mac support |
+| --- | --- | --- |
+| Pulse 1.0 | macOS 14 or later | Apple silicon and Intel |
+
+## Install on a Mac
+
+1. Download the ZIP, extract it, and move **Pulse.app** into **Applications**.
+2. Open the app. This release is ad-hoc signed and has not been notarized by Apple.
+3. If macOS blocks it, open **System Settings → Privacy & Security → Open Anyway**, then confirm that you want to open this downloaded app.
+
+Updating? Quit the running app first, then replace the copy in Applications.
+
+## What it shows
+
+| Reading | A closer look |
 | --- | --- |
-| How busy each CPU core is | **Processor load** for a per-core breakdown and history. |
-| Which apps are using the most memory | **Memory usage** for a graph and the five largest measured apps. |
-| How much space is left | **Disk usage** for capacity, available storage, and application sizes. |
-| How fast data is moving | **Network activity** for upload and download speeds. Hover over the graph to inspect a reading. |
-| How much data you’ve transferred | **Network Data** for today, the last 7 days, and the last 30 days while the app was running. |
+| **CPU** | Live processor load, per-core activity, and history. |
+| **Memory** | Memory usage over time and the five largest measured apps. |
+| **Disk** | Capacity, available storage, and application sizes. |
+| **Network** | Live upload and download speeds. Hover over the graph to inspect a reading. |
+| **Data usage** | Transfer totals for today, the last 7 days, and the last 30 days while Pulse runs. |
 
-In **Settings → Menu bar**, choose which readings appear together. Show both network directions or just one, in bits or bytes per second. Turn all readings off to keep only the pulse icon.
+## Make the menu bar yours
+
+In **Settings → Menu bar**, choose the readings you want to see together. Show upload, download, or both; switch between bits and bytes per second. Turn all readings off to keep only the Pulse icon.
+
+Click the menu-bar icon to open the dashboard. Select a CPU, memory, disk, or network card for a closer look. To start Pulse automatically, enable **Settings → Preferences → Open at login**.
 
 ## Privacy
 
-Monitoring history stays on your Mac. CPU and memory history covers up to 30 days while the app runs. Choosing **Show public IP** contacts ipify to look up your public address.
+Monitoring history stays on your Mac. CPU and memory history covers up to 30 days while Pulse runs; gaps can appear when the app is closed or your Mac is asleep. Choosing **Show public IP** contacts ipify to look up your public address.
 
-## Support and feedback
+## Help and updates
 
-Read the [FAQ](FAQ.md) for setup and usage questions. To report a bug or suggest a feature, [open an issue](https://github.com/shrotshahariar/Pulse/issues). Include your Pulse and macOS versions when reporting a bug.
+- [Frequently asked questions](FAQ.md) — setup, readings, history, and menu-bar options.
+- [Release notes](https://github.com/shrotshahariar/Pulse/releases/latest) — the currently published download.
+- [Report a bug or request a feature](https://github.com/shrotshahariar/Pulse/issues) — include your Pulse and macOS versions.
+- [Contact the developer](CONTACT.md).
 
-Developed by [Shahariar Jaman (@shrotshahariar)](https://github.com/shrotshahariar). Pulse is proprietary freeware. © 2026 shrotshahariar. All rights reserved.
+Pulse is proprietary freeware. The app is free to use; application source is private.
+
+Made by [Shahariar Jaman](https://github.com/shrotshahariar). © 2026 shrotshahariar. All rights reserved.
